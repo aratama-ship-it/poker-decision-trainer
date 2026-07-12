@@ -6,6 +6,12 @@
 
 最初の設計は **オンライン6-maxキャッシュゲームのプリフロップ専用MVP** だったが、現在は同じ思想でフロップ初級問題も追加済み。目的は「GTO表を暗記する」ことではなく、初心者が毎問ひとつずつ判断材料を覚え、自分のミス傾向を知ること。
 
+## 公開
+
+- GitHub: https://github.com/aratama-ship-it/poker-decision-trainer （Public）
+- GitHub Pages: https://aratama-ship-it.github.io/poker-decision-trainer/ （2026-07-12公開。仲間はこのURLを開くだけで遊べる）
+- 変更をpushしてもGitHub Pagesへは自動反映される（mainブランチ直下がそのまま配信される）。ローカルのindex.html/app.js/styles.cssのキャッシュバスター(?v=N)更新も忘れずコミットすること
+
 ## 現在の方針
 
 - プリフロップ専用MVPから拡張し、フロップ・ターン・リバーの初級問題も追加済み（2026-07-10〜11）
