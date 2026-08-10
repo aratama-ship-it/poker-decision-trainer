@@ -43,7 +43,7 @@
 
 ファイル候補:
 
-`app-dev/poker-decision-trainer/docs/2026-07-xx-initial-question-set.md`
+`apps/Analyze-app/poker-decision-trainer/docs/2026-07-xx-initial-question-set.md`
 
 内容:
 
@@ -64,7 +64,7 @@
 
 ファイル候補:
 
-`app-dev/poker-decision-trainer/docs/2026-07-xx-mistake-taxonomy.md`
+`apps/Analyze-app/poker-decision-trainer/docs/2026-07-xx-mistake-taxonomy.md`
 
 内容:
 
@@ -88,7 +88,7 @@
 
 ファイル候補:
 
-`app-dev/poker-decision-trainer/docs/2026-07-xx-feedback-copy-guide.md`
+`apps/Analyze-app/poker-decision-trainer/docs/2026-07-xx-feedback-copy-guide.md`
 
 内容:
 
@@ -104,7 +104,7 @@
 
 ファイル候補:
 
-`app-dev/poker-decision-trainer/docs/2026-07-xx-mvp-screen-design.md`
+`apps/Analyze-app/poker-decision-trainer/docs/2026-07-xx-mvp-screen-design.md`
 
 内容:
 
@@ -119,13 +119,13 @@
 
 既存の土台:
 
-`app-dev/poker-decision-trainer/docs/2026-07-09-interface-design.md`
+`apps/Analyze-app/poker-decision-trainer/docs/2026-07-09-interface-design.md`
 
 ### 5. 実装前データ型最終案
 
 ファイル候補:
 
-`app-dev/poker-decision-trainer/docs/2026-07-xx-data-model-final-draft.md`
+`apps/Analyze-app/poker-decision-trainer/docs/2026-07-xx-data-model-final-draft.md`
 
 内容:
 

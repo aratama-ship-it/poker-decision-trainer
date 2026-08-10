@@ -40,7 +40,7 @@
 ## 現在の実装状態
 
 - 静的HTML/CSS/JSで実装済み
-- 起動: `app-dev/poker-decision-trainer` で `python3 -m http.server 5173`（launch.jsonにも `poker-decision-trainer` 名でポート8451で登録済み）
+- 起動: `apps/Analyze-app/poker-decision-trainer` で `python3 -m http.server 5173`（launch.jsonにも `poker-decision-trainer` 名でポート8451で登録済み）
 - 問題プール: 55問
   - プリフロップ15問
   - フロップ10問

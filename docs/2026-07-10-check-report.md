@@ -1,5 +1,7 @@
 # Poker Decision Trainer: 2026-07-10 チェックメモ
 
+> 配置注記（2026-08-02）: 以下は当時の確認記録。現在のプロジェクト本体は `apps/Analyze-app/poker-decision-trainer/` にある。
+
 ## 確認したこと
 
 - プロジェクト本体は `web-projects/poker-decision-trainer` ではなく `app-dev/poker-decision-trainer` に移動している。

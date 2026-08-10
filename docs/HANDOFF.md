@@ -10,10 +10,10 @@
 
 実装ファイル:
 
-- `app-dev/poker-decision-trainer/index.html`
-- `app-dev/poker-decision-trainer/styles.css`
-- `app-dev/poker-decision-trainer/app.js`
-- `app-dev/poker-decision-trainer/README.md`
+- `apps/Analyze-app/poker-decision-trainer/index.html`
+- `apps/Analyze-app/poker-decision-trainer/styles.css`
+- `apps/Analyze-app/poker-decision-trainer/app.js`
+- `apps/Analyze-app/poker-decision-trainer/README.md`
 
 ユーザーの意向:
 
@@ -27,13 +27,13 @@
 
 ## 最初に読むファイル
 
-1. `app-dev/poker-decision-trainer/PROJECT_NOTES.md`
-2. `app-dev/poker-decision-trainer/docs/2026-07-09-preflop-mvp-design.md`
-3. `app-dev/poker-decision-trainer/docs/2026-07-09-mode-design-deep-dive.md`
-4. `app-dev/poker-decision-trainer/docs/2026-07-09-market-research.md`
-5. `app-dev/poker-decision-trainer/docs/2026-07-09-product-positioning.md`
-6. `app-dev/poker-decision-trainer/docs/2026-07-09-interface-design.md`
-7. `app-dev/poker-decision-trainer/docs/2026-07-09-next-work-plan.md`
+1. `apps/Analyze-app/poker-decision-trainer/PROJECT_NOTES.md`
+2. `apps/Analyze-app/poker-decision-trainer/docs/2026-07-09-preflop-mvp-design.md`
+3. `apps/Analyze-app/poker-decision-trainer/docs/2026-07-09-mode-design-deep-dive.md`
+4. `apps/Analyze-app/poker-decision-trainer/docs/2026-07-09-market-research.md`
+5. `apps/Analyze-app/poker-decision-trainer/docs/2026-07-09-product-positioning.md`
+6. `apps/Analyze-app/poker-decision-trainer/docs/2026-07-09-interface-design.md`
+7. `apps/Analyze-app/poker-decision-trainer/docs/2026-07-09-next-work-plan.md`
 8. `obsidian-vault/tasks/タスク一覧.md` の「ポーカー判断練習アプリ」項目
 
 ## 決定済み
@@ -74,7 +74,7 @@
 最小構成:
 
 ```text
-app-dev/poker-decision-trainer/
+apps/Analyze-app/poker-decision-trainer/
   package.json
   index.html
   src/
@@ -91,7 +91,7 @@ app-dev/poker-decision-trainer/
 
 ## 現在の実装確認タスク
 
-1. `app-dev/poker-decision-trainer` で `python3 -m http.server 5173` を起動する
+1. `apps/Analyze-app/poker-decision-trainer` で `python3 -m http.server 5173` を起動する
 2. `http://localhost:5173` を開く
 3. プリフロップを5問解く
 4. フロップを5問解く
@@ -167,43 +167,43 @@ app-dev/poker-decision-trainer/
 現在の実装をチェックする場合:
 
 ```text
-app-dev/poker-decision-trainer の README.md、PROJECT_NOTES.md、docs/HANDOFF.md を読んで、現在の静的HTML/CSS/JS実装をレビューしてください。特にプリフロップ15問・フロップ10問の問題データ、UI表示、localStorage集計、ドキュメントの整合性を確認してください。
+apps/Analyze-app/poker-decision-trainer の README.md、PROJECT_NOTES.md、docs/HANDOFF.md を読んで、現在の静的HTML/CSS/JS実装をレビューしてください。特にプリフロップ15問・フロップ10問の問題データ、UI表示、localStorage集計、ドキュメントの整合性を確認してください。
 ```
 
 Claude Codeで再開する場合:
 
 ```text
-app-dev/poker-decision-trainer の PROJECT_NOTES.md と docs/HANDOFF.md と docs/2026-07-09-preflop-mvp-design.md を読んで、プリフロップ専用MVPを Vite + React + TypeScript で実装してください。まずは問題5問、Fold/Call/Raise、回答後解説、localStorageの正答率保存まででお願いします。
+apps/Analyze-app/poker-decision-trainer の PROJECT_NOTES.md と docs/HANDOFF.md と docs/2026-07-09-preflop-mvp-design.md を読んで、プリフロップ専用MVPを Vite + React + TypeScript で実装してください。まずは問題5問、Fold/Call/Raise、回答後解説、localStorageの正答率保存まででお願いします。
 ```
 
 モード設計も反映する場合:
 
 ```text
-app-dev/poker-decision-trainer の PROJECT_NOTES.md、docs/HANDOFF.md、docs/2026-07-09-preflop-mvp-design.md、docs/2026-07-09-mode-design-deep-dive.md を読んで、プリフロップ専用MVPを実装してください。最初はドリルモードと弱点分析の最小版を優先し、Question型には wrongActionExplanations / sourceType / confidence / reviewStatus を含めてください。
+apps/Analyze-app/poker-decision-trainer の PROJECT_NOTES.md、docs/HANDOFF.md、docs/2026-07-09-preflop-mvp-design.md、docs/2026-07-09-mode-design-deep-dive.md を読んで、プリフロップ専用MVPを実装してください。最初はドリルモードと弱点分析の最小版を優先し、Question型には wrongActionExplanations / sourceType / confidence / reviewStatus を含めてください。
 ```
 
 競合調査も反映する場合:
 
 ```text
-app-dev/poker-decision-trainer/docs/2026-07-09-market-research.md も読んで、GTO WizardやLucidと正面衝突しないよう、日本語初心者向け・誤答理由・ミスの型分析を中心にMVPを設計してください。
+apps/Analyze-app/poker-decision-trainer/docs/2026-07-09-market-research.md も読んで、GTO WizardやLucidと正面衝突しないよう、日本語初心者向け・誤答理由・ミスの型分析を中心にMVPを設計してください。
 ```
 
 プロダクト軸も反映する場合:
 
 ```text
-app-dev/poker-decision-trainer/docs/2026-07-09-product-positioning.md も読んで、国内初心者がオンライン6-max卓を始める場面に寄せてください。フィードバックは優しすぎず、初心者の判断ミスを mistakeName と wrongActionExplanations で明確に指摘する設計にしてください。
+apps/Analyze-app/poker-decision-trainer/docs/2026-07-09-product-positioning.md も読んで、国内初心者がオンライン6-max卓を始める場面に寄せてください。フィードバックは優しすぎず、初心者の判断ミスを mistakeName と wrongActionExplanations で明確に指摘する設計にしてください。
 ```
 
 次の設計作業から始める場合:
 
 ```text
-app-dev/poker-decision-trainer/docs/2026-07-09-next-work-plan.md と docs/2026-07-09-interface-design.md を読んで、実装には入らず、初期20問の問題設計、ミス名・タグ体系、フィードバック文テンプレート、MVP画面設計、データ型最終案を順番に作ってください。
+apps/Analyze-app/poker-decision-trainer/docs/2026-07-09-next-work-plan.md と docs/2026-07-09-interface-design.md を読んで、実装には入らず、初期20問の問題設計、ミス名・タグ体系、フィードバック文テンプレート、MVP画面設計、データ型最終案を順番に作ってください。
 ```
 
 より小さく始める場合:
 
 ```text
-app-dev/poker-decision-trainer の設計資料を読んで、まずはプレーンHTML/CSS/JSで動くプロトタイプを作ってください。問題5問、3択、回答後解説だけで大丈夫です。
+apps/Analyze-app/poker-decision-trainer の設計資料を読んで、まずはプレーンHTML/CSS/JSで動くプロトタイプを作ってください。問題5問、3択、回答後解説だけで大丈夫です。
 ```
 
 ## 注意
