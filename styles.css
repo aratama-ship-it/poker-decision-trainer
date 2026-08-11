@@ -4,7 +4,7 @@
   --surface: #ffffff;
   --surface-soft: #edf3ec;
   --text: #17231d;
-  --muted: #65736b;
+  --muted: #637169;   /* --surface-soft の上で4.42しかなかったため2%濃くした(全背景で4.5:1確保) */
   --line: #dce5dc;
   --primary: #166844;
   --primary-dark: #0f4d32;
